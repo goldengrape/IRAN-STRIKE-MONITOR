@@ -4,8 +4,14 @@
         <title>Geopolitical Market Dashboard RSS Feed</title>
         <description>Daily updates on key macroeconomic indicators (VIX, Brent, US10Y, SPY, HYG) tracking geopolitical risks.</description>
         <link>https://github.com/jules-11467788464661651638/geopolitical-dashboard</link>
-        <lastBuildDate>Mon, 28 Dec 2026 00:23:49 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 03:18:23 +0000</lastBuildDate>
         
+        <item>
+            <title>Market Data Update: Tue, 29 Dec 2026 03:18:23 +0000</title>
+            <description>VIX: 15.43 | Brent Oil: 88.91 $/bbl | 10Y Yield: 5.04 % | SPY: -0.22 % | HYG: -0.1 % | Gold: 3620.9 | USD: 106.45 | BTC: 48884.65</description>
+            <pubDate>Tue, 29 Dec 2026 03:18:23 +0000</pubDate>
+            <guid isPermaLink="false">2026-12-29T03:18:23.105724+00:00</guid>
+        </item>
         <item>
             <title>Market Data Update: Mon, 28 Dec 2026 00:23:49 +0000</title>
             <description>VIX: 14.82 | Brent Oil: 87.28 $/bbl | 10Y Yield: nan % | SPY: 0.79 % | HYG: 0.22 % | Gold: 3633.5 | USD: 106.1 | BTC: 49185.29</description>
@@ -179,12 +185,6 @@
             <description>VIX: 23.81 | Brent Oil: 91.09 $/bbl | 10Y Yield: 4.94 % | SPY: 1.62 % | HYG: 0.12 % | Gold: nan | USD: 104.24 | BTC: 59822.58</description>
             <pubDate>Mon, 30 Nov 2026 02:18:09 +0000</pubDate>
             <guid isPermaLink="false">2026-11-30T02:18:09.362939+00:00</guid>
-        </item>
-        <item>
-            <title>Market Data Update: Sun, 29 Nov 2026 01:44:46 +0000</title>
-            <description>VIX: 23.81 | Brent Oil: 95.44 $/bbl | 10Y Yield: 4.94 % | SPY: 0 % | HYG: 0.12 % | Gold: 3639.6 | USD: 104.01 | BTC: 59166.99</description>
-            <pubDate>Sun, 29 Nov 2026 01:44:46 +0000</pubDate>
-            <guid isPermaLink="false">2026-11-29T01:44:46.860686+00:00</guid>
         </item>
     </channel>
 </rss>
